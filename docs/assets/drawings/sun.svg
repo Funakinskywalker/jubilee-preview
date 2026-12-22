@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 176" width="180" height="176">
+ <defs>
+   <filter id="ink" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".13" numOctaves="3" result="noise" seed="2"/>
+    <feDisplacementMap in="SourceGraphic" in2="noise" scale="3" xChannelSelector="R" yChannelSelector="G"/>
+   </filter>
+   <filter id="grain">
+    <feTurbulence baseFrequency=".75" numOctaves="3" seed="7" type="fractalNoise" result="grain"/>
+    <feColorMatrix in="grain" type="saturate" values="0" />
+    <feComponentTransfer><feFuncA type="linear" slope=".36"/></feComponentTransfer>
+    <feComposite in2="SourceGraphic" operator="in" result="one"/>
+    <feBlend in="SourceGraphic" in2="one" mode="overlay"/>
+   </filter>
+ </defs>
+ <g filter="url(#ink)" transform="rotate(-11 90 88)">
+  <g stroke="#ffb730" stroke-width="7.5" fill="none" stroke-linecap="round">
+    <path d="M88 22 86 6M118 27l7-15M139 43l13-13M155 67l16-6M157 96l17 1M147 123l14 8M128 143l8 12M103 154l4 15M72 152l-5 16M47 138l-11 13M29 112l-15 7M24 86 5 84M31 59l-15-8M54 34 42 19"/>
+  </g>
+  <path filter="url(#grain)" fill="#ffca42" d="M91 32c29-1 56 24 56 54 0 32-25 58-57 57-28 0-57-20-57-55 0-30 25-55 58-56Z"/>
+  <g fill="#394154"><ellipse cx="69" cy="82" rx="3.5" ry="5.9"/><ellipse cx="110" cy="82" rx="3.6" ry="5.8"/></g>
+  <path d="M78 97q11 16 24-1" fill="none" stroke="#394154" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#fb8861"><ellipse cx="57" cy="96" rx="7.5" ry="5.2"/><ellipse cx="123" cy="96" rx="7.6" ry="5.2"/></g>
+ </g>
+</svg>
