@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 325 190" width="325" height="190">
+ <defs>
+  <filter id="paper" x="-10%" width="120%" y="-10%" height="120%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".36" numOctaves="4" seed="8" result="turb"/>
+    <feDisplacementMap in="SourceGraphic" in2="turb" scale="5.5" xChannelSelector="R" yChannelSelector="G" result="displaced"/>
+    <feColorMatrix in="turb" type="saturate" values="0"/>
+    <feComponentTransfer><feFuncA type="linear" slope=".42"/></feComponentTransfer>
+    <feComposite in2="displaced" operator="in" result="texture"/>
+    <feBlend in="displaced" in2="texture" mode="overlay"/>
+  </filter>
+ </defs>
+ <g filter="url(#paper)">
+  <g fill="none" stroke-linecap="round" transform="rotate(8 168 116)">
+   <path d="M42 157C42 72 94 18 161 17c78-1 126 53 125 140" stroke="#fb795e" stroke-width="21"/>
+   <path d="M66 157C65 94 103 40 162 41c65 1 99 50 99 116" stroke="#ffbd42" stroke-width="19"/>
+   <path d="M90 155c-2-47 24-91 73-91 47-1 75 47 75 91" stroke="#65be95" stroke-width="18"/>
+   <path d="M114 156c-1-36 16-68 50-68 32 0 51 32 50 68" stroke="#6bbce1" stroke-width="17"/>
+  </g>
+  <path d="M18 146c-14-11-8-33 9-34-4-27 36-41 50-11 12-9 33 1 32 18 23 4 19 35-3 35-25 0-66 3-88-8" fill="#fff"/>
+  <path d="M15 149q13 8 53 7t37 0m-80-43c-2-11 7-24 21-25" fill="none" stroke="#b8ddea" stroke-linecap="round" stroke-width="3"/>
+  <path d="M222 179c-26-1-27-37-6-40 1-19 22-26 35-15 9-30 53-16 48 11 26 0 28 40 0 42-28 2-48 1-77 2" fill="white"/>
+  <path d="M211 176c13 6 58 5 88 2m-97-25q1-10 12-14" fill="none" stroke="#baddea" stroke-width="3" stroke-linecap="round"/>
+ </g>
+</svg>

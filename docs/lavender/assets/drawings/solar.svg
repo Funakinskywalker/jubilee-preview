@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="276" viewBox="0 0 400 276">
+ <defs>
+   <filter id="paint" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="3" seed="12" result="noise"/>
+    <feColorMatrix in="noise" type="saturate" values="0"/>
+    <feComponentTransfer><feFuncA type="linear" slope=".32"/></feComponentTransfer>
+    <feComposite in2="SourceGraphic" operator="in" result="texture"/>
+    <feBlend in="SourceGraphic" in2="texture" mode="overlay"/>
+   </filter>
+   <filter id="brush"><feTurbulence type="fractalNoise" baseFrequency=".21" numOctaves="3" seed="2" result="wobble"/><feDisplacementMap in="SourceGraphic" in2="wobble" scale="2.5" xChannelSelector="R" yChannelSelector="B"/></filter>
+   <path id="shine" fill="#fff" d="M0-15C2-6 4-3 11 0 4 2 2 5 0 14-2 5-3 2-11 0q9-3 11-15Z"/>
+   <path id="star" fill="#ffc440" d="M0-14 5-5 15-4 8 3 9 14 0 9-10 14-8 3-15-4-4-5Z"/>
+   <path id="cloud" fill="#fff" d="M7 30Q-4 27 0 20T13 12C22-11 43-1 46 14c15-1 21 16 7 17Z"/>
+   <g id="musical" fill="none" stroke="currentColor" stroke-width="4">
+    <path d="M0 0v-24l18-6v24M0-20l18-6"/>
+    <g fill="currentColor" stroke="none"><ellipse rx="7" ry="5" cx="-5" transform="rotate(-12)"/><ellipse rx="7" ry="5" cx="13" cy="-5" transform="rotate(-12 13 -5)"/></g>
+   </g>
+ </defs>
+ <g stroke-linejoin="round" stroke-linecap="round" filter="url(#paint)">
+ <path fill="#d8f0e9" d="M0 0h400v276H0Z"/>
+ <g filter="url(#brush)">
+   <path d="M-2 197q59-26 141 2c82 14 142-53 270-29v125H-5Z" fill="#a1d48e"/>
+   <path d="M-2 229q88-52 216-35 126 14 200-11v114H-5Z" fill="#f9df9e"/>
+   <use href="#cloud" transform="translate(166 52) scale(1.12)"/>
+   <use href="#cloud" transform="translate(280 88) scale(.96)"/>
+   <g transform="translate(87 77) rotate(-10)">
+    <circle fill="#ffca4b" r="34"/>
+    <path fill="none" stroke="#f8b339" stroke-width="5" d="M-5-43v-8m23 11 5-9m11 21 8-7m2 28 10-1m-12 23 9 4M29 32l8 9M8 43l2 9m-25-9-5 9m-14-24-9 8m-2-25-9 3m11-23-9-3m20-18-7-7m15-1-5-10"/>
+    <g fill="#2c4355"><ellipse cx="-10" cy="-6" rx="2.4" ry="3.6"/><ellipse cx="10" cy="-6" rx="2.4" ry="3.6"/></g>
+    <path d="M-7 6q8 12 15 0" stroke="#2c4355" fill="none" stroke-width="2.5"/>
+   </g>
+   <g stroke="#fff" stroke-width="5" fill="none"><path d="M65 157h45M53 175h43M74 191h14"/></g>
+   <g transform="rotate(-9 220 162)">
+    <path d="m173 119 3 52M239 119l-2 52" stroke="#be8751" stroke-width="11"/>
+    <path fill="#25557c" stroke="#fffcf0" stroke-width="6" d="m128 133 24-45 120 14-24 46z"/>
+    <path fill="none" stroke="#82bdd8" stroke-width="2.5" d="m145 134 23-43m0 47 23-44m0 45 24-42m-1 45 24-41m-98 10 118 13"/>
+    <path d="m249 131q47-9 36 30" stroke="#dd7156" stroke-width="4" fill="none"/>
+    <rect x="112" y="155" width="196" height="36" rx="10" fill="#f37150"/>
+    <path fill="#fea84a" d="M113 163q-1-9 10-9h172q13 0 12 10Z"/>
+    <path d="M191 178h36" stroke="#fff" stroke-width="5"/>
+    <circle cx="305" cy="173" r="7" fill="#ffec99"/>
+    <g fill="#263d56"><circle cx="155" cy="192" r="31"/><circle cx="267" cy="192" r="31"/></g>
+    <g fill="#f7f4de"><circle cx="155" cy="192" r="16"/><circle cx="267" cy="192" r="16"/></g>
+    <g fill="#fa7155"><circle cx="155" cy="192" r="7"/><circle cx="267" cy="192" r="7"/></g>
+   </g>
+   <path fill="none" stroke="#fff" stroke-width="4" d="M58 218h54m-6 21h15m164-18h68"/>
+   <use href="#shine" transform="translate(308 135) scale(.78)"/>
+   <use href="#star" transform="translate(263 58) scale(.78)"/>
+   <g fill="none" stroke="#3c9577" stroke-width="5"><path d="m34 184-8-12m15 9 2-17m307-10-5-14m11 15 9-11"/></g>
+ </g>
+ </g>
+</svg>
